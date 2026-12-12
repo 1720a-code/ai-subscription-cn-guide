@@ -1,5 +1,3 @@
-# ai-subscription-cn-guide
-2026 国内 AI 订阅避坑指南：ChatGPT Plus/Pro、Codex、Grok、Gemini 套餐对比、Session/SSO 获取教程与常见拒付排查
 # 2026 国内 AI 订阅实用指南（ChatGPT / Codex / Grok / Gemini）
 
 整理 2026 年国内用户订阅主流海外 AI 会员时最常遇到的几个问题：**套餐档位怎么选、为什么海外支付总被拒付、独立账号直充怎么拿 Session / SSO、以及如何避开拼车共享号的封号坑**。
@@ -45,7 +43,7 @@
 
 ## 四、按需查阅的专题指南
 
-- **ChatGPT 代充与选型**：[ChatGPT Plus / Pro 订阅指南与避坑](https://elqovra.com/discover/chatgpt-plus-recharge-guide-2026)
+- **ChatGPT 代充与选型**：[ChatGPT Plus / Pro 订阅指南与避坑](https://elqovra.com/discover/chatgpt-plus-recharge-2026)
 - **Grok 代充与四档对比**：[Grok 代充怎么买？SuperGrok 国内充值教程与四档对比](https://elqovra.com/discover/grok-recharge-guide-2026)
 - **Gemini 开通与选型**：[Gemini 代充怎么买？Plus / Pro / Ultra 开通流程](https://elqovra.com/discover/gemini-recharge-guide-2026)
 - **安全避坑清单**：[AI 订阅代充安全吗？防黑卡、防封号自查清单](https://elqovra.com/discover/ai-subscription-safety-guide-2026)
